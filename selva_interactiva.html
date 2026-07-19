@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selva Interactiva</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos CSS personalizados -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<!-- Fondo que cambia con scroll -->
+<div class="bg-layer" id="bg-layer"></div>
+
+<!-- ===== HOJAS IZQUIERDA ===== -->
+<div class="leaf leaf-l1" id="leaf-l1">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <path d="M50 95 Q55 70 75 55 Q95 40 85 20 Q75 5 50 15 Q25 5 15 20 Q5 40 25 55 Q45 70 50 95Z" />
+    <path d="M50 15 Q50 50 50 95" stroke="#1B5E20" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <path d="M50 40 Q65 35 75 30" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 55 Q35 50 25 45" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 70 Q65 65 70 60" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+  </svg>
+</div>
+<div class="leaf leaf-l2" id="leaf-l2">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <path d="M50 95 Q55 70 75 55 Q95 40 85 20 Q75 5 50 15 Q25 5 15 20 Q5 40 25 55 Q45 70 50 95Z" />
+    <path d="M50 15 Q50 50 50 95" stroke="#1B5E20" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <path d="M50 40 Q65 35 75 30" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 55 Q35 50 25 45" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 70 Q65 65 70 60" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+  </svg>
+</div>
+<div class="leaf leaf-l3" id="leaf-l3">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <path d="M50 95 Q55 70 75 55 Q95 40 85 20 Q75 5 50 15 Q25 5 15 20 Q5 40 25 55 Q45 70 50 95Z" />
+    <path d="M50 15 Q50 50 50 95" stroke="#1B5E20" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <path d="M50 40 Q65 35 75 30" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 55 Q35 50 25 45" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 70 Q65 65 70 60" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+  </svg>
+</div>
+<div class="leaf leaf-l4" id="leaf-l4">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <path d="M50 95 Q55 70 75 55 Q95 40 85 20 Q75 5 50 15 Q25 5 15 20 Q5 40 25 55 Q45 70 50 95Z" />
+    <path d="M50 15 Q50 50 50 95" stroke="#1B5E20" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <path d="M50 40 Q65 35 75 30" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 55 Q35 50 25 45" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 70 Q65 65 70 60" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+  </svg>
+</div>
+<div class="leaf leaf-l5" id="leaf-l5">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <path d="M50 95 Q55 70 75 55 Q95 40 85 20 Q75 5 50 15 Q25 5 15 20 Q5 40 25 55 Q45 70 50 95Z" />
+    <path d="M50 15 Q50 50 50 95" stroke="#1B5E20" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <path d="M50 40 Q65 35 75 30" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 55 Q35 50 25 45" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 70 Q65 65 70 60" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+  </svg>
+</div>
+<div class="leaf leaf-l6" id="leaf-l6">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <path d="M50 95 Q55 70 75 55 Q95 40 85 20 Q75 5 50 15 Q25 5 15 20 Q5 40 25 55 Q45 70 50 95Z" />
+    <path d="M50 15 Q50 50 50 95" stroke="#1B5E20" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <path d="M50 40 Q65 35 75 30" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 55 Q35 50 25 45" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 70 Q65 65 70 60" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+  </svg>
+</div>
+
+<!-- ===== HOJAS DERECHA ===== -->
+<div class="leaf leaf-r1" id="leaf-r1">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <path d="M50 95 Q45 70 25 55 Q5 40 15 20 Q25 5 50 15 Q75 5 85 20 Q95 40 75 55 Q55 70 50 95Z" />
+    <path d="M50 15 Q50 50 50 95" stroke="#1B5E20" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <path d="M50 40 Q35 35 25 30" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 55 Q65 50 75 45" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 70 Q35 65 30 60" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+  </svg>
+</div>
+<div class="leaf leaf-r2" id="leaf-r2">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <path d="M50 95 Q45 70 25 55 Q5 40 15 20 Q25 5 50 15 Q75 5 85 20 Q95 40 75 55 Q55 70 50 95Z" />
+    <path d="M50 15 Q50 50 50 95" stroke="#1B5E20" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <path d="M50 40 Q35 35 25 30" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 55 Q65 50 75 45" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 70 Q35 65 30 60" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+  </svg>
+</div>
+<div class="leaf leaf-r3" id="leaf-r3">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <path d="M50 95 Q45 70 25 55 Q5 40 15 20 Q25 5 50 15 Q75 5 85 20 Q95 40 75 55 Q55 70 50 95Z" />
+    <path d="M50 15 Q50 50 50 95" stroke="#1B5E20" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <path d="M50 40 Q35 35 25 30" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 55 Q65 50 75 45" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 70 Q35 65 30 60" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+  </svg>
+</div>
+<div class="leaf leaf-r4" id="leaf-r4">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <path d="M50 95 Q45 70 25 55 Q5 40 15 20 Q25 5 50 15 Q75 5 85 20 Q95 40 75 55 Q55 70 50 95Z" />
+    <path d="M50 15 Q50 50 50 95" stroke="#1B5E20" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <path d="M50 40 Q35 35 25 30" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 55 Q65 50 75 45" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 70 Q35 65 30 60" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+  </svg>
+</div>
+<div class="leaf leaf-r5" id="leaf-r5">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <path d="M50 95 Q45 70 25 55 Q5 40 15 20 Q25 5 50 15 Q75 5 85 20 Q95 40 75 55 Q55 70 50 95Z" />
+    <path d="M50 15 Q50 50 50 95" stroke="#1B5E20" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <path d="M50 40 Q35 35 25 30" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 55 Q65 50 75 45" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 70 Q35 65 30 60" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+  </svg>
+</div>
+<div class="leaf leaf-r6" id="leaf-r6">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <path d="M50 95 Q45 70 25 55 Q5 40 15 20 Q25 5 50 15 Q75 5 85 20 Q95 40 75 55 Q55 70 50 95Z" />
+    <path d="M50 15 Q50 50 50 95" stroke="#1B5E20" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <path d="M50 40 Q35 35 25 30" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 55 Q65 50 75 45" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 70 Q35 65 30 60" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+  </svg>
+</div>
+
+<!-- ===== HOJAS INFERIORES ===== -->
+<div class="leaf leaf-bl" id="leaf-bl">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <path d="M50 5 Q55 30 75 45 Q95 60 85 80 Q75 95 50 85 Q25 95 15 80 Q5 60 25 45 Q45 30 50 5Z" />
+    <path d="M50 85 Q50 50 50 5" stroke="#1B5E20" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <path d="M50 60 Q65 65 75 70" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 45 Q35 50 25 55" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 30 Q65 35 70 40" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+  </svg>
+</div>
+<div class="leaf leaf-br" id="leaf-br">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <path d="M50 5 Q45 30 25 45 Q5 60 15 80 Q25 95 50 85 Q75 95 85 80 Q95 60 75 45 Q55 30 50 5Z" />
+    <path d="M50 85 Q50 50 50 5" stroke="#1B5E20" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <path d="M50 60 Q35 65 25 70" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 45 Q65 50 75 55" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M50 30 Q35 35 30 40" stroke="#1B5E20" stroke-width="1" fill="none" opacity="0.5"/>
+  </svg>
+</div>
+
+<!-- Contenido principal estructurado con Bootstrap -->
+<div class="content">
+  <!-- Título Principal -->
+  <h1 class="mb-5 text-center">TOROMONAS</h1>
+
+  <!-- SECCIÓN 1: INICIO / INTRODUCCIÓN -->
+  <section class="mb-5">
+    <h2 class="section-title mb-4">Introducción</h2>
+    
+    <!-- Hero Section - Frase Destacada -->
+    <blockquote class="blockquote border-start border-4 ps-4 mb-5" style="border-color: #2d5016;">
+      <p class="mb-0">"Los pueblos indígenas aislados son la metáfora de otro mundo posible, el espejo donde mirarnos para salvar nuestra propia humanidad".</p>
+    </blockquote>
+
+    <!-- Texto de Desarrollo -->
+    <p>
+      En los rincones más profundos de la Amazonía y el Gran Chaco boliviano habitan cerca de una decena de naciones y pueblos indígenas en situación de aislamiento voluntario o contacto inicial. Para estas culturas, el rechazo a la sociedad globalizada no es un acto de atraso, sino una <strong>estrategia consciente de supervivencia</strong> frente a siglos de persecución, enfermedades y despojo de sus territorios.
+    </p>
+    <p>
+      Hoy, estos pueblos se encuentran en una situación de extrema vulnerabilidad. El avance de la frontera agrícola, la deforestación, la minería ilegal y la presencia de empresas madereras transnacionales amenazan con hacer desaparecer los ecosistemas que sostienen su vida. Su extinción no solo sería una tragedia humana y un etnocidio silencioso, sino también la pérdida irreparable de una biodiversidad protegida milenariamente por sus verdaderos guardianes.
+    </p>
+
+    <!-- Subsección: La Misión Madidi -->
+    <h4 class="mt-5 mb-3">La Misión Madidi: En busca del pueblo invisible</h4>
+    <p>
+      A partir del año 2000, y con un fuerte impulso en las últimas décadas, la iniciativa <strong>Expansión Madidi</strong> se adentró en el Parque Nacional Madidi (Norte de La Paz) con un objetivo crucial: recopilar indicios, rastrear crónicas coloniales y alertar al Estado y al mundo sobre la presencia del pueblo <strong>Toromona</strong>.
+    </p>
+    <p>
+      Los Toromonas son el último grupo étnico no contactado de Bolivia. Al investigar su historia y proteger su entorno, no solo buscamos preservar una cultura mítica, sino defender el derecho absoluto de un pueblo a decidir su propio destino en libertad.
+    </p>
+  </section>
+
+  <!-- SECCIÓN 2: CONTEXTO LEGAL Y DERECHOS -->
+  <section class="mb-5" style="margin-top: 50vh;">
+    <h2 class="section-title mb-4">Contexto Legal y Derechos</h2>
+    
+    <!-- Frase Destacada -->
+    <blockquote class="blockquote border-start border-4 ps-4 mb-5" style="border-color: #2d5016;">
+      <p class="mb-0">"El Estado garantizará la vida de los pueblos indígenas en aislamiento voluntario y no contactados, respetando su derecho a permanecer en esa condición".</p>
+    </blockquote>
+
+    
+
+    <!-- Subsección 1 -->
+    <h4 class="mt-5 mb-3">El Artículo 31 de la CPE: El Escudo Constitucional</h4>
+    <p>
+      Bolivia cuenta con uno de los marcos jurídicos más avanzados del mundo en cuanto a los derechos de las naciones originarias. El pilar fundamental que protege a las comunidades más vulnerables es el <strong>Artículo 31 de la Constitución Política del Estado (CPE)</strong>.
+    </p>
+    <p>
+      Este artículo reconoce explícitamente que los pueblos indígenas en situación de alta vulnerabilidad deben ser protegidos de manera prioritaria. El Estado boliviano tiene la obligación legal de salvaguardar sus formas de vida individuales y colectivas, respetar su decisión de no formar parte de la sociedad mayoritaria y consolidar legalmente los territorios que ocupan ancestralmente.
+    </p>
+
+    <!-- Subsección 2 -->
+    <h4 class="mt-5 mb-3">Las 3 Categorías de la Vulnerabilidad</h4>
+    <p>Para aplicar la ley de manera efectiva, el marco constitucional identifica tres realidades críticas:</p>
+    
+    <ul class="list-group list-group-flush" style="font-family: 'Montserrat', sans-serif;">
+      <li class="list-group-item">
+        <strong>1. Pueblos en peligro de extinción:</strong> Culturas cuyo número de habitantes ha sido drásticamente reducido por el contacto externo deficiente o enfermedades, quedando bajo un asedio constante. Ejemplos de esto son los Araonas, Pacahuaras, Chacobos o los Urus del Altiplano.
+      </li>
+      <li class="list-group-item">
+        <strong>2. Pueblos en aislamiento voluntario:</strong> Comunidades que han decidido cortar o evitar todo lazo con la sociedad envolvente como mecanismo de defensa, refugiándose en áreas de difícil acceso.
+      </li>
+      <li class="list-group-item">
+        <strong>3. No contactados:</strong> Grupos que jamás han establecido una relación formal o sostenida con el mundo exterior, manteniendo intacta su independencia absoluta de la civilización moderna, como es el caso específico de los <strong>Toromonas</strong>.
+      </li>
+    </ul>
+
+    <h4 class="mt-5 mb-3">Un Compromiso Internacional</h4>
+    <p>
+      La legislación boliviana no actúa sola. El país ha ratificado mediante ley la Declaración de las Naciones Unidas sobre los Derechos de los Pueblos Indígenas (2007) y el Convenio 169 de la OIT.
+    </p>
+    <p>
+      Expertos y relatores internacionales de derechos humanos —como el mexicano Rodolfo Stavenhagen o el célebre indigenista brasileño Sydney Possuelo— han señalado reiteradamente que la globalización y la codicia por los recursos naturales son las peores enfermedades para estos pueblos. Respetar los tratados internacionales y las leyes nacionales no es solo un deber legal, es una carrera contra el tiempo para evitar la desaparición de culturas únicas en el planeta.
+    </p>
+  </section>
+
+  <!-- SECCIÓN 3: FICHA TÉCNICA DEL PUEBLO TOROMONA -->
+  <section class="mb-5" style="margin-top: 50vh;">
+    <h2 class="section-title mb-4">Pueblo Toromona</h2>
+
+  
+
+    <!-- Sección de Mapa Principal -->
+    <div class="image-section" style="margin-top: 30px;">
+      <h4>🗺️ Ubicación Geográfica del Pueblo Toromona</h4>
+      <img src="./img/mapa.jpg" alt="Mapa de la ubicación del pueblo Toromona en el Parque Nacional Madidi">
+      <p class="image-caption">Mapa de la ecorregión amazónica y zona de presunta habitabilidad del pueblo Toromona en el Parque Nacional Madidi, Norte de La Paz.</p>
+    </div>
+
+    <!-- Masonry Layout con Data Cards -->
+    <div class="masonry-container">
+      <!-- Card 1: ¿Quiénes son? -->
+      <div class="masonry-item">
+        <div class="data-card">
+          <h5>🌍 ¿Quiénes son?</h5>
+          <p>
+            Es el último grupo étnico completamente no contactado de Bolivia. Son comunidades nómadas y recolectoras que han elegido el aislamiento absoluto en el corazón de la selva como su única vía de preservación cultural y resistencia frente al etnocidio global.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 2: Ubicación -->
+      <div class="masonry-item">
+        <div class="data-card">
+          <h5>📍 Ubicación Geográfica</h5>
+          <p>
+            Habitan en el Norte del departamento de La Paz (Provincia Iturralde), dentro del Parque Nacional Madidi. Su territorio se concentra en la frontera con Pando y Perú, específicamente en las cuencas vírgenes del río Heath (Sonene) y río Colorado (Pukamayu).
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 3: Población -->
+      <div class="masonry-item">
+        <div class="data-card">
+          <h5>👥 Población</h5>
+          <p>
+            <strong>Cuantitativamente desconocida.</strong> Al no tener contacto con la sociedad mayoritaria, no figuran en los censos oficiales del Estado. Su demografía es cualitativa y se calcula indirectamente únicamente a través de rastros, huellas y avistamientos de campamentos temporales en la selva.
+          </p>
+        </div>
+      </div>
+
+      <!-- Sección de Vestimenta con Imagen -->
+      <div class="image-section">
+        <h4>👗 Aspectos Culturales y Estilo de Vida</h4>
+        <img src="./img/vestimenta.jpg" alt="Recreación de vestimenta indígena Tacana">
+        <p class="image-caption">Recreación de las prendas y fibras naturales utilizadas tradicionalmente por los pueblos de la familia lingüística Tacana.</p>
+      </div>
+
+      <!-- Card 4: Vestimenta -->
+      <div class="masonry-item">
+        <div class="data-card">
+          <h5>🧵 Vestimenta y Materiales</h5>
+          <p>
+            Su indumentaria está elaborada enteramente con elementos del bosque. Utilizan la corteza de árboles golpeada y ablandada (tapa), complementada con adornos e hilos hechos de fibras vegetales, plumas de aves exóticas y semillas recolectadas de la selva.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 5: Idioma -->
+      <div class="masonry-item">
+        <div class="data-card">
+          <h5>🗣️ Idioma</h5>
+          <p>
+            Pertenecen a la <strong>familia lingüística Tacana</strong>. Se presume que guardan una estrecha relación y similitud dialectal con el idioma de los Araonas, sus parientes étnicos más cercanos, aunque su lengua permanece mayormente documentada solo fragmentariamente.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 6: Subsistencia -->
+      <div class="masonry-item">
+        <div class="data-card">
+          <h5>🏹 Subsistencia (Economía de la Selva)</h5>
+          <p>
+            Su vida depende de la armonía con el entorno. Practican la caza con arcos y flechas, la pesca en ríos interiores, la recolección de plantas medicinales y frutos silvestres, y una agricultura itinerante a pequeña escala, sembrando principalmente maíz, calabazas y yuca en claros de la selva (chacos).
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 7: Espiritualidad -->
+      <div class="masonry-item">
+        <div class="data-card">
+          <h5>🌿 Espiritualidad y Religión</h5>
+          <p>
+            Poseen un sistema chamánico profundamente ligado a la naturaleza. Carecen de templos físicos; para los Toromonas, las montañas, los grandes árboles y los ríos amazónicos son entidades sagradas y vivas que albergan a sus ancestros y deidades protectoras.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 8: Organización Social -->
+      <div class="masonry-item">
+        <div class="data-card">
+          <h5>👨‍👩‍👧‍👦 Organización Social</h5>
+          <p>
+            Estructurada en clanes familiares compactos y nómadas. Las decisiones se toman de forma colectiva y consensuada, guiadas por el conocimiento de los ancianos y la autoridad de líderes o caciques, cuya función es la defensa territorial y guía de rutas de migración.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- SECCIÓN 4: CRÓNICA HISTÓRICA -->
+  <section class="mb-5" style="margin-top: 50vh;">
+    <h2 class="section-title mb-4">Crónica Histórica: De la Colonia a la Fiebre del Caucho</h2>
+
+  
+
+    <!-- Introducción -->
+    <p class="mt-5" style="font-size: 1.05rem; line-height: 1.9;">
+      La historia de los Toromonas no es la de un pueblo sumiso, sino la de una de las resistencias más prolongadas y exitosas del continente americano. Su aislamiento actual no es un accidente geográfico; es el resultado de decisiones drásticas para preservar su libertad ante los mayores invasores de la Amazonía.
+    </p>
+
+    <!-- Subsección 1 -->
+    <h4 class="mt-5 mb-3">🏹 La Resistencia Amazónica y el Cacique Tarano (Siglo XVI)</h4>
+    <p>
+      A diferencia de los grandes imperios andinos, la selva baja opuso una resistencia feroz a los conquistadores españoles. Entre 1567 y 1569, el capitán Juan Álvarez Maldonado organizó una gran expedición militar hacia la llamada "Nueva Andalucía" (zona del río Madre de Dios o Amaru Mayu).
+    </p>
+    <p>
+      Fue allí donde emergió la figura mítica del <strong>cacique Tarano</strong>, líder de los Toromonas. Tarano unificó a las tribus de la región, emboscó a las tropas españolas y destruyó la expedición, frenando la expansión colonial en la cuenca baja durante décadas y defendiendo su soberanía territorial con arcos y flechas.
+    </p>
+
+
+    <!-- Subsección 2 -->
+    <h4 class="mt-5 mb-3">✝️ El Impacto Misionero (Siglos XVII-XVIII)</h4>
+    <p>
+      Durante los siglos posteriores, la estrategia de conquista cambió de las armas a la fe. Los misioneros franciscanos entraron desde Apolobamba y Carabaya, fundando reducciones como San Antonio de Isiamas en 1721. Aunque el contacto con las misiones redujo a muchos grupos étnicos debido a epidemias catastróficas de viruela y disentería, sectores importantes de los Toromonas decidieron adentrarse aún más en las cabeceras de los ríos inexplorados, rechazando la vida en las misiones.
+    </p>
+
+    <!-- Subsección 3 -->
+    <h4 class="mt-5 mb-3">⚰️ El Etnocidio del Caucho (Siglos XIX-XX)</h4>
+    <p>
+      El capítulo más oscuro para la Amazonía boliviana llegó con el <em>boom</em> de la explotación de la goma y el caucho. Empresas transnacionales y barones locales esclavizaron a miles de indígenas, destruyendo redes sociales enteras y provocando matanzas masivas. Para los Toromonas, esta época significó el punto de quiebre: <strong>la huida hacia las zonas más profundas e inaccesibles del actual Parque Madidi</strong> se convirtió en la única opción para evitar el exterminio y la esclavitud.
+    </p>
+
+    <!-- Subsección 4 -->
+    <h4 class="mt-5 mb-3">🪞 El Espejo Araona: Un Testimonio de Supervivencia</h4>
+    <p>
+      ¿Cómo entender a un pueblo al que no podemos ver? La respuesta está en sus parientes étnicos más cercanos: los <strong>Araonas</strong>. Tras ser casi exterminados durante la fiebre del caucho, los Araonas lograron reconstruir su cultura y población a partir de solo dos familias sobrevivientes. Su estilo de vida actual, sus sistemas de siembra y su lengua son el "espejo" científico que nos permite comprender cómo los Toromonas han logrado florecer en el aislamiento absoluto de la selva paceña.
+    </p>
+  </section>
+
+  <!-- SECCIÓN 5: SITUACIÓN ACTUAL, AMENAZAS Y LLAMADO A LA ACCIÓN -->
+  <section class="mb-5" style="margin-top: 50vh;">
+    <h2 class="section-title mb-4">Situación Actual, Amenazas y Llamado a la Acción</h2>
+
+
+
+    <!-- Imagen Principal -->
+    <div class="image-section" style="margin-top: 30px; margin-bottom: 30px;">
+      <h4>🌳 Amenazas del Siglo XXI</h4>
+      <img src="./img/amenazas.jpg" alt="Deforestación e invasión territorial en la Amazonía">
+      <p class="image-caption">La deforestación y la minería ilegal avanzan sobre los límites de las áreas protegidas en el norte de Bolivia, amenazando directamente el territorio de los Toromonas.</p>
+    </div>
+
+    <!-- Subsección 1: Amenazas -->
+    <h4 class="mt-5 mb-3">⚠️ Las Amenazas del Siglo XXI: El Cerco a la Selva</h4>
+    <p>
+      El aislamiento de los Toromonas está en grave peligro. Las fronteras de la civilización moderna avanzan sobre el Parque Nacional Madidi a un ritmo alarmante. Entre las amenazas más urgentes e inmediatas se encuentran:
+    </p>
+
+    <!-- Tarjetas de Amenazas -->
+    <div class="threat-cards" style="margin: 30px 0;">
+      <div class="threat-card">
+        <h5>🪵 Invasión Maderera Ilegal</h5>
+        <p>
+          Campamentos ilegales extraen maderas preciosas aproximándose peligrosamente a la cuenca del río Cachimayu, un área de tránsito Toromona.
+        </p>
+      </div>
+
+      <div class="threat-card">
+        <h5>⛏️ Minería de Oro</h5>
+        <p>
+          El uso de mercurio y la proliferación de dragas en los ríos amazónicos contaminan las fuentes de agua y ahuyentan la fauna de la que depende el pueblo no contactado para subsistir.
+        </p>
+      </div>
+
+      <div class="threat-card">
+        <h5>🚨 Actividades Ilícitas</h5>
+        <p>
+          El uso de zonas profundas de la selva para el narcotráfico y la apertura de sendas clandestinas vulneran la seguridad y la paz de estas comunidades.
+        </p>
+      </div>
+    </div>
+
+    <!-- Alerta de Vulnerabilidad -->
+    <div class="alert-box">
+      <h5>🔴 ALERTA DE VULNERABILIDAD CRÍTICA</h5>
+      <p>
+        Cualquier contacto forzado, incluso el cruce accidental con madereros, podría desencadenar epidemias masivas para las cuales los Toromonas no tienen defensas inmunológicas, provocando un etnocidio instantáneo.
+      </p>
+    </div>
+
+    <!-- Subsección 2: La Zona de Reserva Absoluta -->
+    <h4 class="mt-5 mb-3">📜 La Zona de Reserva Absoluta (2006)</h4>
+    <p>
+      En el año 2006, gracias a las presiones de activistas, científicos y defensores de los derechos humanos, se emitió una resolución histórica que declaró una <strong>Zona Intangible y de Reserva Absoluta</strong> dentro del Parque Madidi. En este territorio, el Estado prohíbe cualquier tipo de asentamiento, concesión maderera o actividad extractiva.
+    </p>
+    <p>
+      Sin embargo, el gran desafío actual no es solo tener la ley en el papel, sino garantizar que el guardaparquismo y el monitoreo eviten de forma real las incursiones externas. La protección de los Toromonas depende de la voluntad política firme de Bolivia y de la solidaridad internacional para defender sus derechos fundamentales.
+    </p>
+
+    <!-- Llamado a la Acción -->
+    <div class="call-to-action">
+      <h4 style="color: #fff; font-family: 'Lilita One', cursive; font-size: 1.6rem; text-align: center; margin-bottom: 20px;">💚 Llamado a la Conciencia Colectiva</h4>
+      <p style="color: #fff; font-size: 1.1rem; text-align: center; line-height: 1.9;">
+        Los Toromonas no son un legado del pasado. Son nuestros contemporáneos, ciudadanos del mundo con el derecho inalienable a existir en libertad. Su supervivencia es nuestro desafío común. Solo mediante la vigilancia constante, la educación ambiental y el respeto absoluto de sus territorios podremos garantizar que el último pueblo completamente libre de Bolivia continúe escribiendo su propia historia en el corazón de la Amazonía.
+      </p>
+    </div>
+  </section>
+<!-- Script JavaScript personalizado -->
+<script src="script.js"></script>
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
