@@ -372,60 +372,61 @@ h1, h2, h3, h4, h5, h6 {
 
 @media (max-width: 768px) {
   .content {
-    padding: 80px 16px 40px;
+    padding: 90px 18px 50px;
   }
 
-  .leaf-l1, .leaf-r1 { width: 115px; height: 115px; }
-  .leaf-l2, .leaf-r2 { width: 95px; height: 95px; }
-  .leaf-l3, .leaf-r3 { width: 80px; height: 80px; }
-  .leaf-l4, .leaf-r4 { width: 105px; height: 105px; }
-  .leaf-l5, .leaf-r5 { width: 90px; height: 90px; }
-  .leaf-l6, .leaf-r6 { width: 100px; height: 100px; }
+  .leaf-l1, .leaf-r1 { width: 135px; height: 135px; }
+  .leaf-l2, .leaf-r2 { width: 115px; height: 115px; }
+  .leaf-l3, .leaf-r3 { width: 100px; height: 100px; }
+  .leaf-l4, .leaf-r4 { width: 125px; height: 125px; }
+  .leaf-l5, .leaf-r5 { width: 110px; height: 110px; }
+  .leaf-l6, .leaf-r6 { width: 120px; height: 120px; }
   .leaf-bl, .leaf-br {
     display: block;
-    width: 110px;
-    height: 110px;
-    opacity: 0.95;
+    width: 130px;
+    height: 130px;
+    opacity: 0.97;
   }
 
   .content h1 {
-    font-size: 2.4rem;
-    line-height: 1.1;
+    font-size: 2.8rem;
+    line-height: 1.05;
   }
 
   .content h2 {
-    font-size: 1.8rem;
+    font-size: 2.1rem;
   }
 
   .content p {
-    font-size: 1.05rem;
-    line-height: 1.8;
+    font-size: 1.12rem;
+    line-height: 1.85;
   }
 
   .card {
-    margin-bottom: 20px;
+    margin-bottom: 22px;
   }
 
   .blockquote {
-    font-size: 1.15rem;
-    padding: 20px 15px;
+    font-size: 1.2rem;
+    padding: 22px 16px;
   }
 
   .content h3 {
-    font-size: 1.5rem;
+    font-size: 1.65rem;
   }
 
   .content h4 {
-    font-size: 1.2rem;
+    font-size: 1.3rem;
   }
 
   .list-group-item {
-    padding: 16px 12px;
+    padding: 18px 14px;
+    font-size: 1rem;
   }
 
   .masonry-container {
     grid-template-columns: 1fr;
-    gap: 18px;
+    gap: 20px;
   }
 
   .masonry-item-full {
@@ -434,15 +435,15 @@ h1, h2, h3, h4, h5, h6 {
 
   .data-card,
   .image-section {
-    padding: 20px;
+    padding: 22px;
   }
 
   .data-card h5 {
-    font-size: 1.3rem;
+    font-size: 1.4rem;
   }
 
   .image-section img {
-    margin: 12px 0;
+    margin: 14px 0;
   }
 
   .threat-cards {
@@ -450,22 +451,22 @@ h1, h2, h3, h4, h5, h6 {
   }
 
   .alert-box {
-    padding: 20px;
+    padding: 22px;
   }
 
   .alert-box h5 {
-    font-size: 1.25rem;
+    font-size: 1.35rem;
   }
 
   .call-to-action {
-    padding: 25px 20px;
+    padding: 28px 22px;
   }
 
   .call-to-action h4 {
-    font-size: 1.3rem;
+    font-size: 1.4rem;
   }
 
   .call-to-action p {
-    font-size: 1rem;
+    font-size: 1.05rem;
   }
 }
