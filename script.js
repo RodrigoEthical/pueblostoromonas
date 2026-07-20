@@ -94,5 +94,45 @@
     scrollY = window.scrollY;
   }, { passive: true });
 
+  const openMembersModalButton = document.getElementById('openMembersModal');
+  const membersOverlay = document.getElementById('membersOverlay');
+  const closeMembersModalButton = document.getElementById('closeMembersModal');
+
+  function openMembersModal() {
+    if (membersOverlay) {
+      membersOverlay.hidden = false;
+      document.body.style.overflow = 'hidden';
+    }
+  }
+
+  function closeMembersModal() {
+    if (membersOverlay) {
+      membersOverlay.hidden = true;
+      document.body.style.overflow = '';
+    }
+  }
+
+  if (openMembersModalButton) {
+    openMembersModalButton.addEventListener('click', openMembersModal);
+  }
+
+  if (closeMembersModalButton) {
+    closeMembersModalButton.addEventListener('click', closeMembersModal);
+  }
+
+  if (membersOverlay) {
+    membersOverlay.addEventListener('click', (event) => {
+      if (event.target === membersOverlay) {
+        closeMembersModal();
+      }
+    });
+  }
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && membersOverlay && !membersOverlay.hidden) {
+      closeMembersModal();
+    }
+  });
+
   requestAnimationFrame(animate);
 })();

@@ -154,10 +154,13 @@
 <!-- Contenido principal estructurado con Bootstrap -->
 <div class="content">
   <!-- Título Principal -->
-  <h1 class="mb-5 text-center">TOROMONAS</h1>
+  <h1 class="mb-3 text-center">TOROMONAS</h1>
 
   <!-- SECCIÓN 1: INICIO / INTRODUCCIÓN -->
   <section class="mb-5">
+
+    
+
     <h2 class="section-title mb-4">Introducción</h2>
     
     <!-- Hero Section - Frase Destacada -->
@@ -184,7 +187,7 @@
   </section>
 
   <!-- SECCIÓN 2: CONTEXTO LEGAL Y DERECHOS -->
-  <section class="mb-5" style="margin-top: 50vh;">
+  <section class="mb-5" style="margin-top: 5vh;">
     <h2 class="section-title mb-4">Contexto Legal y Derechos</h2>
     
     <!-- Frase Destacada -->
@@ -229,7 +232,7 @@
   </section>
 
   <!-- SECCIÓN 3: FICHA TÉCNICA DEL PUEBLO TOROMONA -->
-  <section class="mb-5" style="margin-top: 50vh;">
+  <section class="mb-5" style="margin-top: 5vh;">
     <h2 class="section-title mb-4">Pueblo Toromona</h2>
 
   
@@ -334,7 +337,7 @@
   </section>
 
   <!-- SECCIÓN 4: CRÓNICA HISTÓRICA -->
-  <section class="mb-5" style="margin-top: 50vh;">
+  <section class="mb-5" style="margin-top: 5vh;">
     <h2 class="section-title mb-4">Crónica Histórica: De la Colonia a la Fiebre del Caucho</h2>
 
   
@@ -374,7 +377,7 @@
   </section>
 
   <!-- SECCIÓN 5: SITUACIÓN ACTUAL, AMENAZAS Y LLAMADO A LA ACCIÓN -->
-  <section class="mb-5" style="margin-top: 50vh;">
+  <section class="mb-5" style="margin-top: 5vh;">
     <h2 class="section-title mb-4">Situación Actual, Amenazas y Llamado a la Acción</h2>
 
 
@@ -440,12 +443,38 @@
         Los Toromonas no son un legado del pasado. Son nuestros contemporáneos, ciudadanos del mundo con el derecho inalienable a existir en libertad. Su supervivencia es nuestro desafío común. Solo mediante la vigilancia constante, la educación ambiental y el respeto absoluto de sus territorios podremos garantizar que el último pueblo completamente libre de Bolivia continúe escribiendo su propia historia en el corazón de la Amazonía.
       </p>
     </div>
+    
   </section>
+
+  <div class="text-center mt-5 mb-4">
+    <button type="button" class="btn btn-members" id="openMembersModal">
+      🌿 Miembros del grupo
+    </button>
+  </div>
+
+  <div class="members-overlay" id="membersOverlay" hidden>
+    <div class="members-modal-card" role="dialog" aria-modal="true" aria-labelledby="membersModalLabel">
+      <div class="members-modal-header">
+        <h5 class="members-modal-title" id="membersModalLabel">Integrantes del grupo</h5>
+        <button type="button" class="members-close-btn" id="closeMembersModal" aria-label="Cerrar">×</button>
+      </div>
+      <div class="members-modal-body">
+        <ul class="members-list">
+          <li>Flores Rojas Paola Alejandra</li>
+          <li>Chino Saavedra Karen Mariel</li>
+          <li>Jorge Yucra Oscar Rodrigo</li>
+          <li>Michelle Sanjinez Pozo</li>
+          <li>Erick Rafael Fernández Maigua</li>
+          <li>Pamela Raquel Condori Canaviri</li>
+          <li>Vela Andia Lionel Gabriel</li>
+          <li>Maria Vasquez Licona</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
 <!-- Script JavaScript personalizado -->
 <script src="script.js"></script>
-
-<!-- Bootstrap JS Bundle -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
