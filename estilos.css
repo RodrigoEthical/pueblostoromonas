@@ -369,49 +369,80 @@ h1, h2, h3, h4, h5, h6 {
   color: #fff;
   margin: 0;
 }
-  .leaf-l1, .leaf-r1 { width: 100px; height: 100px; }
-  .leaf-l2, .leaf-r2 { width: 80px; height: 80px; }
-  .leaf-l3, .leaf-r3 { width: 70px; height: 70px; }
-  .leaf-l4, .leaf-r4 { width: 90px; height: 90px; }
-  .leaf-l5, .leaf-r5 { width: 75px; height: 75px; }
-  .leaf-l6, .leaf-r6 { width: 85px; height: 85px; }
-  .leaf-bl, .leaf-br { display: none; }
-  
-  .content h1 { 
-    font-size: 2rem; 
+
+@media (max-width: 768px) {
+  .content {
+    padding: 80px 16px 40px;
   }
-  
+
+  .leaf-l1, .leaf-r1 { width: 115px; height: 115px; }
+  .leaf-l2, .leaf-r2 { width: 95px; height: 95px; }
+  .leaf-l3, .leaf-r3 { width: 80px; height: 80px; }
+  .leaf-l4, .leaf-r4 { width: 105px; height: 105px; }
+  .leaf-l5, .leaf-r5 { width: 90px; height: 90px; }
+  .leaf-l6, .leaf-r6 { width: 100px; height: 100px; }
+  .leaf-bl, .leaf-br {
+    display: block;
+    width: 110px;
+    height: 110px;
+    opacity: 0.95;
+  }
+
+  .content h1 {
+    font-size: 2.4rem;
+    line-height: 1.1;
+  }
+
   .content h2 {
-    font-size: 1.5rem;
+    font-size: 1.8rem;
   }
-  
-  .content p { 
-    font-size: 1rem; 
+
+  .content p {
+    font-size: 1.05rem;
+    line-height: 1.8;
   }
-  
+
   .card {
     margin-bottom: 20px;
   }
 
   .blockquote {
-    font-size: 1.1rem;
+    font-size: 1.15rem;
     padding: 20px 15px;
   }
 
   .content h3 {
-    font-size: 1.4rem;
+    font-size: 1.5rem;
   }
 
   .content h4 {
-    font-size: 1.1rem;
+    font-size: 1.2rem;
+  }
+
+  .list-group-item {
+    padding: 16px 12px;
   }
 
   .masonry-container {
     grid-template-columns: 1fr;
+    gap: 18px;
   }
 
   .masonry-item-full {
     grid-column: 1;
+  }
+
+  .data-card,
+  .image-section {
+    padding: 20px;
+  }
+
+  .data-card h5 {
+    font-size: 1.3rem;
+  }
+
+  .image-section img {
+    margin: 12px 0;
   }
 
   .threat-cards {
@@ -423,7 +454,7 @@ h1, h2, h3, h4, h5, h6 {
   }
 
   .alert-box h5 {
-    font-size: 1.2rem;
+    font-size: 1.25rem;
   }
 
   .call-to-action {
